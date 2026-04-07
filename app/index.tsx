@@ -10,7 +10,7 @@ export default function Index() {
         backgroundColor: "green",
       }}
     >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
+      <Text className="text-red-400 bg-blue-500">Edit app/index.tsx to edit this screen.</Text>
     </View>
   );
 }
